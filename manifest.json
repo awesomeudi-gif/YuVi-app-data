@@ -21,7 +21,7 @@
     }
   ],
   "quizzes": [
-    { "id": "quiz_1", "title": "Physics Mock Test 1", "url": "https://github.com/awesomeudi-gif/YuVi-app-data/quizzes/test-1.json" }
+    { "id": "quiz_1", "title": "Test-1", "url": "https://github.com/awesomeudi-gif/YuVi-app-data/quizzes/test-1.json" }
   ],
   "notifications": [
     { "id": "n_1", "title": "New Lecture 1 & Chapter 1 PDF uploaded!", "date": "11/12/2026" }
