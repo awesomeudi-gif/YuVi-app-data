@@ -1,9 +1,13 @@
 {
   "pdfFolders": [
     {
-      "folderName": "Rajasthan G.K.",
+      "folderName": "Paper 1 - Psychology",
       "files": [
-        { "id": "unit-12-ocr", "title": "Chapter 1", "url": "https://github.com/awesomeudi-gif/YuVi-app-data/pdfs/unit-12-ocr.pdf" }
+        {
+          "id": "unit-1_4",
+          "title": "Unit 1 - 4",
+          "url": "https://awesomeudi-gif.github.io/YuVi-app-data/pdfs/Paper%201/Psychology/Unit-1_4.pdf"
+        }
       ]
     }
   ],
@@ -14,16 +18,24 @@
         {
           "id": "vid_1",
           "title": "Lecture 1",
-          "thumbnailUrl": "https://github.com/awesomeudi-gif/YuVi-app-videos-1/thumb.jpg",
-          "hlsUrl": "https://github.com/awesomeudi-gif/YuVi-app-videos-1/Lecture 1.mp4"
+          "thumbnailUrl": "https://awesomeudi-gif.github.io/YuVi-app-videos-1/thumb.jpg",
+          "hlsUrl": "https://awesomeudi-gif.github.io/YuVi-app-videos-1/Lecture%201.mp4"
         }
       ]
     }
   ],
   "quizzes": [
-    { "id": "quiz_1", "title": "Test-1", "url": "https://github.com/awesomeudi-gif/YuVi-app-data/quizzes/test-1.json" }
+    {
+      "id": "quiz_1",
+      "title": "Rajasthan G.K. - Test 1",
+      "url": "https://awesomeudi-gif.github.io/YuVi-app-data/quizzes/Paper%201/Rajasthan%20G.k./Test%201/Test%201.json"
+    }
   ],
   "notifications": [
-    { "id": "n_1", "title": "New Lecture 1 & Chapter 1 PDF uploaded!", "date": "11/12/2026" }
+    {
+      "id": "n_1",
+      "title": "New Lecture 1 & Unit 1-4 PDF uploaded!",
+      "date": "12/12/2026"
+    }
   ]
 }
